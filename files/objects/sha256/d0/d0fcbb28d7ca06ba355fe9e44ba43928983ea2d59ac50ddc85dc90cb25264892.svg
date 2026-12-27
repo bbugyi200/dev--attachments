@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Mac</title>
+  <desc>Avatar for the Mac agent: a MacBook with a winking robot face. The eyes are a prompt chevron and a block cursor. Everything important sits inside the circle Telegram crops to.</desc>
+  <defs>
+    <radialGradient id="bg" gradientUnits="userSpaceOnUse" cx="400" cy="300" r="860">
+      <stop offset="0" stop-color="#56E690"/><stop offset=".42" stop-color="#20C068"/>
+      <stop offset=".74" stop-color="#0B9254"/><stop offset="1" stop-color="#05603F"/>
+    </radialGradient>
+    <linearGradient id="alu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C6D4CD"/>
+    </linearGradient>
+    <linearGradient id="stem" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#B9CAC1"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#DCE7E1"/><stop offset="1" stop-color="#98ADA3"/>
+    </linearGradient>
+    <linearGradient id="scoop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#768C82"/><stop offset="1" stop-color="#B2C3BA"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#1A6147"/><stop offset=".5" stop-color="#0B3728"/><stop offset="1" stop-color="#052018"/>
+    </linearGradient>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0" y1="370" x2="0" y2="640">
+      <stop offset="0" stop-color="#F6FFF9"/><stop offset="1" stop-color="#6DF7A4"/>
+    </linearGradient>
+    <radialGradient id="ball" cx="38%" cy="30%" r="78%">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#F0FFF5"/><stop offset="1" stop-color="#A9EFC4"/>
+    </radialGradient>
+    <linearGradient id="glare" gradientUnits="userSpaceOnUse" x1="238" y1="300" x2="470" y2="520">
+      <stop offset="0" stop-color="#fff" stop-opacity=".20"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="lift" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="14" stdDeviation="17" flood-color="#02331F" flood-opacity=".50"/>
+    </filter>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="190" y="280" width="644" height="440"><feGaussianBlur stdDeviation="17"/></filter>
+    <filter id="blur" x="-30%" y="-200%" width="160%" height="500%"><feGaussianBlur stdDeviation="17"/></filter>
+    <g id="mug" transform="translate(-5 0)">
+      <path d="M350 390 L428 461 L350 532" fill="none" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="606" y="374" width="80" height="172" rx="30" stroke="none"/>
+      <path d="M456 578 Q517 634 578 578" fill="none" stroke-width="36" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+
+  <g transform="translate(0 46)">
+    <ellipse cx="512" cy="766" rx="350" ry="20" fill="#02301E" opacity=".55" filter="url(#blur)"/>
+
+    <!-- antenna: what makes the laptop an agent -->
+    <g filter="url(#lift)">
+      <rect x="497" y="176" width="30" height="110" rx="12" fill="url(#stem)"/>
+      <circle cx="512" cy="164" r="44" fill="url(#ball)"/>
+    </g>
+
+    <!-- lid, bezel, display -->
+    <g filter="url(#lift)">
+      <rect x="196" y="262" width="632" height="448" rx="54" fill="url(#alu)"/>
+    </g>
+    <rect x="212" y="278" width="600" height="432" rx="40" fill="#04120D"/>
+    <rect x="234" y="300" width="556" height="372" rx="22" fill="url(#screen)"/>
+    <rect x="234" y="300" width="556" height="372" rx="22" fill="url(#glare)"/>
+    <path d="M442 292 H582 V311 Q582 331 562 331 H462 Q442 331 442 311 Z" fill="#04120D"/>
+    <circle cx="512" cy="310" r="7" fill="#2F7359"/>
+
+    <!-- face: prompt chevron, block cursor, smile -->
+    <use href="#mug" fill="#3FEB86" stroke="#3FEB86" filter="url(#glow)" opacity=".75"/>
+    <use href="#mug" fill="url(#face)" stroke="url(#face)"/>
+
+    <!-- base -->
+    <path d="M136 684 H888 V702 Q888 748 842 748 H182 Q136 748 136 702 Z" fill="url(#base)"/>
+    <path d="M424 684 H600 Q598 709 573 709 H451 Q426 709 424 684 Z" fill="url(#scoop)"/>
+  </g>
+</svg>
